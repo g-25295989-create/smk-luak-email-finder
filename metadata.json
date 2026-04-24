@@ -1,0 +1,6 @@
+{
+  "name": "SMK Luak Email Finder",
+  "description": "A web application for SMK Luak students to find their school email addresses and request password resets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
